@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabor Express</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark">
+  <header>
+    <div class="container">
+      <h1>Sabor Express</h1>
+      <button id="toggle-mode">🌙</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Comida quentinha na sua porta</h2>
+      <p>Pratos fresquinhos, entregues rapidinho com todo carinho.</p>
+      <a href="#" class="btn">Ver Cardápio</a>
+    </div>
+  </section>
+
+  <section class="menu">
+    <div class="container">
+      <h3>Nossos Pratos</h3>
+      <div class="card-grid">
+        <div class="card">
+          <img src="images/prato1.jpg" alt="Strogonoff de Frango" />
+          <div class="card-body">
+            <h4>Strogonoff de Frango</h4>
+            <p>Com arroz soltinho, batata palha crocante e molho especial.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/prato2.jpg" alt="Lasanha à Bolonhesa" />
+          <div class="card-body">
+            <h4>Lasanha à Bolonhesa</h4>
+            <p>Camadas de sabor com queijo, carne moída e molho caseiro.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/prato3.jpg" alt="Filé com Fritas" />
+          <div class="card-body">
+            <h4>Filé com Fritas</h4>
+            <p>Filé suculento grelhado na hora com batatas sequinhas.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sobre">
+    <div class="container">
+      <h3>Sobre o Sabor Express</h3>
+      <p>Mais do que comida, entregamos momentos! Com ingredientes selecionados e preparo artesanal, buscamos sempre o melhor sabor para o seu dia.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Sabor Express. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script>
+    const toggleBtn = document.getElementById('toggle-mode');
+    const body = document.body;
+    toggleBtn.addEventListener('click', () => {
+      body.classList.toggle('dark');
+      toggleBtn.textContent = body.classList.contains('dark') ? '🌙' : '☀️';
+    });
+  </script>
+</body>
+</html>
